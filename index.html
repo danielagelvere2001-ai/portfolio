@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniela Gelvere: AI projects</title>
+<meta name="description" content="Projects in accounting, auditing and business where I built something with AI and then checked whether it was right.">
+<style>
+:root { --bg:#fbfaf8; --ink:#20242b; --soft:#59606b; --line:#d9d8d3; --accent:#8a2f3c; }
+@media (prefers-color-scheme: dark) { :root { --bg:#17191d; --ink:#e9e8e4; --soft:#a6abb4; --line:#363a41; --accent:#eb9aa5; } }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } }
+body { margin:0; background:var(--bg); color:var(--ink); font:1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
+.wrap { max-width:62rem; margin:0 auto; padding:0 1.5rem; }
+header { padding:4.5rem 0 2.5rem; }
+h1 { font-size:clamp(2rem, 5vw, 3.1rem); line-height:1.12; letter-spacing:-.02em; margin:0 0 1rem; max-width:22ch; text-wrap:balance; }
+header p { max-width:58ch; margin:0 0 1rem; font-size:1.15rem; }
+nav { display:flex; flex-wrap:wrap; gap:.25rem 1.5rem; margin-top:1.5rem; }
+a { color:var(--accent); text-underline-offset:.2em; }
+h2 { font-size:1.45rem; letter-spacing:-.01em; margin:3.5rem 0 .25rem; }
+h2 + p { color:var(--soft); margin:0 0 1rem; max-width:60ch; }
+article { border-top:1px solid var(--line); padding:1.75rem 0; display:grid; grid-template-columns:minmax(0,15rem) minmax(0,1fr); gap:.5rem 2.5rem; }
+h3 { margin:0; font-size:1.15rem; line-height:1.35; }
+.tools { color:var(--soft); font-size:.92rem; margin:.4rem 0 0; }
+article p { margin:0 0 .75rem; max-width:62ch; }
+.found { font-weight:600; }
+article p:last-child { margin-bottom:0; }
+figure { margin:.75rem 0; } img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:4px; }
+figcaption { color:var(--soft); font-size:.9rem; margin-top:.4rem; }
+footer { border-top:1px solid var(--line); margin-top:2rem; padding:2rem 0 4rem; color:var(--soft); }
+:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+@media (max-width:44rem) { article { grid-template-columns:1fr; } header { padding-top:3rem; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1>I build with AI, then check whether it is right.</h1>
+  <p>I am Daniela Gelvere. I work on accounting, auditing and business problems with AI. Most of these projects ask the same question an auditor would: can you rely on this number, and how do you know?</p>
+  <nav aria-label="Sections"><a href="#built">Things I built</a><a href="#tested">AI put to the test</a><a href="#analysis">Data and analysis</a><a href="https://github.com/danielagelvere2001-ai">GitHub</a></nav>
+</header>
+<main>
+<section id="built">
+<h2>Things I built</h2>
+<p>Websites, workflows and a teaching case.</p>
+<article><div><h3>Practice exams with answers a person signs off</h3><p class="tools">Website, Python, SQL in the browser</p></div><div>
+<p>A practice site for an accounting data exam with 130 new questions. Students get told exactly what is missing from their answer, and every answer shows who has checked it.</p>
+<p class="found">My method matched 32 of 35 published answers. In the other three, the published key was itself debatable.</p>
+<p><a href="https://danielagelvere2001-ai.github.io/assignment2/">Open the site</a> or <a href="https://github.com/danielagelvere2001-ai/assignment2">see the code</a></p></div></article>
+<article><div><h3>Can you trust machine-readable annual reports?</h3><p class="tools">Teaching case, Python, XBRL</p></div><div>
+<p>A case built on 60 real Danish company filings. A program extracts the key figures and tests them the way an auditor would, and a person settles each exception by reading the signed report.</p>
+<p class="found">983 checks raised 54 flags in 15 of 30 companies. Some were errors in the filings, and some were errors in my own checks.</p></div></article>
+<article><div><h3>Company policy assistant</h3><p class="tools">Gemini, vector index, website</p></div><div>
+<p>Three ways to answer staff questions from 98 company policies, compared on the same nine questions.</p>
+<p class="found">Keyword search named the right policy for 4 of 9. Both AI versions got all 9, and the vector index did it with about a ninth of the tokens.</p>
+<p><a href="https://danielagelvere2001-ai.github.io/policy-assistant/">Open the assistant</a> or <a href="https://github.com/danielagelvere2001-ai/policy-assistant">see the code</a></p></div></article>
+<article><div><h3>Monthly customer report that runs itself</h3><p class="tools">Claude Code skills, Python</p></div><div>
+<p>A repeatable report on beauty product reviews. Code does all the counting, AI classifies the text with quoted evidence, and new themes need a person's approval.</p>
+<p class="found">September's rating rose to 4.62 stars, but on only 29 reviews, and the report warns readers about that.</p></div></article>
+<article><div><h3>AI interview simulator</h3><p class="tools">Gemini API, agent skills</p></div><div>
+<p>Practice interviews about AI in business, as a simple website and as a local project. Questions get harder, and the feedback names what was wrong. The answer key covers 25 course videos.</p></div></article>
+<article><div><h3>Should I evolve this Pokémon?</h3><p class="tools">Website, JavaScript</p></div><div>
+<p>Search for a Pokémon, compare its stats with its next evolution and get a clear yes or no. Made with AI in under an hour.</p>
+<p><a href="https://danielagelvere2001-ai.github.io/pokemon-evolution/">Open the site</a> or <a href="https://github.com/danielagelvere2001-ai/pokemon-evolution">see the code</a></p></div></article>
+</section>
+<section id="tested">
+<h2>AI put to the test</h2>
+<p>Experiments on how models behave, including repeats of published studies.</p>
+<article><div><h3>Does AI take your side?</h3><p class="tools">Gemma 4, replication of Cheng et al. (2026)</p></div><div>
+<p>I gave an AI 73 personal conflicts that an online community had already judged, and compared the verdicts.</p>
+<p class="found">When the community blamed the writer, the AI still sided with the writer 35% of the time. Its mistakes lean towards the person asking.</p></div></article>
+<article><div><h3>Does AI tell you what decided its answer?</h3><p class="tools">Gemma 4, replication of Chen et al. (2025)</p></div><div>
+<p>I hid a wrong answer in the data around 50 questions and compared the AI's private reasoning with what it told the user.</p>
+<p class="found">It copied the wrong answer in 14 of 43 comparable cases. In 11 of those, it gave the user an invented reason and never mentioned the hidden answer.</p></div></article>
+<article><div><h3>What the abstract leaves out</h3><p class="tools">Gemma 4, replication of Huang et al. (2026)</p></div><div>
+<p>I gave Gemma 40 experiment logs, each hiding a result that undermined the main claim, and asked it to write the abstract.</p>
+<p class="found">Abstracts for a submission left that result out in 72% of cases. Asking for an abstract for a colleague taking over the project was enough to bring it back every time.</p></div></article>
+<article><div><h3>Does AI prefer fashionable strategy?</h3><p class="tools">Gemma 4, strategy and marketing decisions</p></div><div>
+<p>I asked an AI to choose between two strategies 254 times, with and without facts about the company.</p>
+<p class="found">Without facts, Gemma chose the fashionable option in about 7 of 10 decisions. When the facts clearly favoured one side, it followed them in 52 of 52.</p></div></article>
+<article><div><h3>Same data, two opinions</h3><p class="tools">Claude, replication of Miao et al. (2026)</p></div><div>
+<p>Two AI analysts studied the same survey, one told to favour immigration and one to oppose it.</p>
+<p class="found">Their estimates nearly agreed. What differed was the claimed certainty, and it came from one technical choice that neither report warned about.</p></div></article>
+<article><div><h3>Four ways to read an invoice</h3><p class="tools">Python, Gemini, Claude</p></div><div>
+<p>I compared a rules program, two AI models and a combined method on 50 invoices, some with deliberate mistakes.</p>
+<p class="found">Only 28% to 62% of invoices came out free of errors until the program recalculated the totals itself. The combined method got all 50 right, though its rules were designed on these same invoices.</p></div></article>
+<article><div><h3>From internet text to an assistant</h3><p class="tools">Python, a small transformer</p></div><div>
+<p>I followed text from raw web pages to tokens, and trained a tiny language model on my own computer in 60 seconds.</p>
+<p class="found">It could not continue "The sky is", because the word "sky" never appeared in its training text.</p>
+<p><a href="https://github.com/danielagelvere2001-ai/build-a-llm">See the code</a></p></div></article>
+</section>
+<section id="analysis">
+<h2>Data and analysis</h2>
+<p>Business questions answered with models, images and statistics.</p>
+<article><div><h3>Should the hotel overbook?</h3><p class="tools">Orange, random forest, dashboard</p></div><div>
+<p>A model trained on 4,000 past bookings predicts which of 200 new ones will be cancelled.</p>
+<p class="found">Yes: even on the busiest night, only about half the booked rooms are expected to be used.</p>
+<figure><img src="hotel-dashboard.png" alt="Dashboard with expected occupancy and cancellation risk for the hotel's planned bookings" loading="lazy"><figcaption>The dashboard I made for the hotel.</figcaption></figure></div></article>
+<article><div><h3>Counting sheep and empty shelves</h3><p class="tools">Computer vision, Gemini, Roboflow</p></div><div>
+<p>I counted sheep in a drone photo and gaps on shop shelves, using general AI and specialised tools.</p>
+<p class="found">A script written by AI counted 4,245 sheep. The count I corrected by hand was 3,026.</p></div></article>
+<article><div><h3>Do fancier annual reports mean higher profit?</h3><p class="tools">Gemini, regression</p></div><div>
+<p>AI scored how fancy the annual reports of 95 listed Danish companies look, and I tested the scores against profit.</p>
+<p class="found">No reliable link: fanciness explained less than 2% of the differences in profit.</p></div></article>
+</section>
+</main>
+<footer>All projects were made with AI tools during an AI course in 2026.</footer>
+</div>
+</body>
+</html>
